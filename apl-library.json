@@ -1,20 +1,20 @@
 {
-  "name": "pylev",
-  "package": "pylev",
-  "version": "1.0.0",
-  "title": "مكتبة pylev — مكتبة pylev للغة APL للغة APL",
-  "description": "مكتبة pylev للغة APL. كلمات عربية للغة APL تلف حزمة pylev.",
-  "entry": "pylev_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pylev"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pylev"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pylev"
+ "name": "pylev",
+ "package": "pylev",
+ "version": "1.0.0",
+ "title": "مكتبة pylev للغة APL",
+ "description": "مكتبة pylev للغة APL. كلمات عربية للغة APL تلف حزمة pylev.",
+ "entry": "pylev_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pylev"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pylev"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pylev"
 }
